@@ -1,0 +1,63 @@
+body{
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+.contenedor{
+    width: 80%;
+    margin: auto;
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+.contenedor-logo{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    background-color: orange;
+    padding: 15px;
+}
+
+h2{
+    text-align: center;
+}
+
+.columnas{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.cuadro-azul{
+    width: 45%;
+    background-color: lightblue;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+table{
+    width: 100%;
+}
+
+.dato{
+    width: 90%;
+    padding: 5px;
+}
+
+.contenedor-enviar{
+    text-align: center;
+    margin-top: 20px;
+}
+
+input[type="submit"]{
+    padding: 10px 20px;
+}
+
+.pie{
+    text-align: center;
+    background-color: orange;
+    padding: 10px;
+    margin-top: 20px;
+}
